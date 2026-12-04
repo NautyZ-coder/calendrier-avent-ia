@@ -1,0 +1,24 @@
+=== Etat DEV : AUTH_RESEND_KEY et MAIL_FROM absents ===
+source testée :
+function isTropDeDemandes(err: unknown) {
+  return (
+    err instanceof ConvexError &&
+    (err.data as { code?: string } | undefined)?.code === 'TROP_DE_DEMANDES'
+  )
+}
+
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught Error: AUTH_RESEND_KEY manquante dans les variables Convex.
+    at sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:40:21)
+    at handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 1 : name=Error instanceof ConvexError=false data=undefined -> isTropDeDemandes=false
+
+Dernière erreur, message brut (masqué) : [CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Simulation prod (message="Server Error", data recopiée) : message contient le code = false -> isTropDeDemandes=false
+Erreur réelle, message écrasé par "Server Error" : isTropDeDemandes=false
+Error simple dont le message contient TROP_DE_DEMANDES : false
+ConvexError {code:"EMAIL_INVALIDE"} : false
+ConvexError chaîne "TROP_DE_DEMANDES" : false
+undefined / null : false / false

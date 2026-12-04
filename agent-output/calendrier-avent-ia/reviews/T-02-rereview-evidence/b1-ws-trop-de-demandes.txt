@@ -1,0 +1,72 @@
+=== DEV avec AUTH_RESEND_KEY factice + MAIL_FROM factice (posés temporairement par la re-revue) ===
+source testée :
+function isTropDeDemandes(err: unknown) {
+  return (
+    err instanceof ConvexError &&
+    (err.data as { code?: string } | undefined)?.code === 'TROP_DE_DEMANDES'
+  )
+}
+
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught Error: Resend : API key is invalid
+    at <anonymous> (../../convex/ResendOTP.ts:57:5)
+    at async verifierPuisEnvoyer (../../convex/ResendOTP.ts:25:0)
+    at async sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:43:6)
+    at async handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 1 : name=Error instanceof ConvexError=false data=undefined -> isTropDeDemandes=false
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught Error: Resend : API key is invalid
+    at <anonymous> (../../convex/ResendOTP.ts:57:5)
+    at async verifierPuisEnvoyer (../../convex/ResendOTP.ts:25:0)
+    at async sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:43:6)
+    at async handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 2 : name=Error instanceof ConvexError=false data=undefined -> isTropDeDemandes=false
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught Error: Resend : API key is invalid
+    at <anonymous> (../../convex/ResendOTP.ts:57:5)
+    at async verifierPuisEnvoyer (../../convex/ResendOTP.ts:25:0)
+    at async sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:43:6)
+    at async handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 3 : name=Error instanceof ConvexError=false data=undefined -> isTropDeDemandes=false
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught Error: Resend : API key is invalid
+    at <anonymous> (../../convex/ResendOTP.ts:57:5)
+    at async verifierPuisEnvoyer (../../convex/ResendOTP.ts:25:0)
+    at async sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:43:6)
+    at async handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 4 : name=Error instanceof ConvexError=false data=undefined -> isTropDeDemandes=false
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught Error: Resend : API key is invalid
+    at <anonymous> (../../convex/ResendOTP.ts:57:5)
+    at async verifierPuisEnvoyer (../../convex/ResendOTP.ts:25:0)
+    at async sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:43:6)
+    at async handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 5 : name=Error instanceof ConvexError=false data=undefined -> isTropDeDemandes=false
+[CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Uncaught ConvexError: {"code":"TROP_DE_DEMANDES"}
+    at handler (../convex/otpLimit.ts:21:11)
+
+    at async verifierPuisEnvoyer (../../convex/ResendOTP.ts:25:0)
+    at async sendVerificationRequest [as sendVerificationRequest] (../../convex/ResendOTP.ts:43:6)
+    at async handleEmailAndPhoneProvider (../../node_modules/@convex-dev/auth/src/server/implementation/signIn.ts:154:6)
+    at async handler (../../node_modules/@convex-dev/auth/src/server/implementation/index.ts:416:26)
+
+appel 6 : name=ConvexError instanceof ConvexError=true data={"code":"TROP_DE_DEMANDES"} -> isTropDeDemandes=true
+
+Dernière erreur, message brut (masqué) : [CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+Simulation prod (message="Server Error", data recopiée) : message contient le code = false -> isTropDeDemandes=true
+Erreur réelle, message écrasé par "Server Error" : isTropDeDemandes=true
+Error simple dont le message contient TROP_DE_DEMANDES : false
+ConvexError {code:"EMAIL_INVALIDE"} : false
+ConvexError chaîne "TROP_DE_DEMANDES" : false
+undefined / null : false / false

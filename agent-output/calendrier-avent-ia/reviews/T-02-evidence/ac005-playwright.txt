@@ -1,0 +1,2 @@
+AC-005 URL finale : http://localhost:5173/
+AC-001 (etape email, 375x667) sans scroll : true [ 667, 667 ]

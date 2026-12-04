@@ -1,0 +1,7 @@
+envoi 1 : message affiché = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; étape code atteinte = false
+envoi 2 : message affiché = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; étape code atteinte = false
+envoi 3 : message affiché = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; étape code atteinte = false
+envoi 4 : message affiché = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; étape code atteinte = false
+envoi 5 : message affiché = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; étape code atteinte = false
+envoi 6 : message affiché = "Trop de demandes. Attends 10 minutes puis redemande un code." ; étape code atteinte = false
+  après envoi 6 : scrollHeight=667 innerHeight=667 -> sans scroll

@@ -1,0 +1,30 @@
+# npm audit report
+
+ws  8.0.0 - 8.22.2
+Severity: high
+ws: Memory exhaustion DoS via unbounded automatic pong responses - https://github.com/advisories/GHSA-37g9-w4hg-h9qr
+fix available via `npm audit fix --force`
+Will install convex@1.31.7, which is a breaking change
+node_modules/ws
+  convex  >=1.31.8-alpha.0
+  Depends on vulnerable versions of ws
+  node_modules/convex
+    @convex-dev/batch-worker  *
+    Depends on vulnerable versions of convex
+    Depends on vulnerable versions of convex-helpers
+    node_modules/@convex-dev/batch-worker
+    @convex-dev/rate-limiter  >=0.4.0-alpha.0
+    Depends on vulnerable versions of @convex-dev/batch-worker
+    Depends on vulnerable versions of convex
+    node_modules/@convex-dev/rate-limiter
+    convex-helpers  >=0.1.114-alpha.0
+    Depends on vulnerable versions of convex
+    node_modules/convex-helpers
+
+5 high severity vulnerabilities
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force

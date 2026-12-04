@@ -1,0 +1,30 @@
+## mutant: capacity 6
+     × AC-004 : 5 demandes passent, la 6e est refusée 47ms
+     × après 10 min un jeton est rendu : la 6e passe, pas la 7e 3ms
+     × un refus par email ne consomme pas de jeton global 3ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > AC-004 : 5 demandes passent, la 6e est refusée
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > après 10 min un jeton est rendu : la 6e passe, pas la 7e
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > un refus par email ne consomme pas de jeton global
+      Tests  3 failed | 2 passed (5)
+## mutant: global 301
+     × AC-004b : 300 emails distincts passent, le 301e est refusé 202ms
+     × un refus par email ne consomme pas de jeton global 155ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > AC-004b : 300 emails distincts passent, le 301e est refusé
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > un refus par email ne consomme pas de jeton global
+      Tests  2 failed | 3 passed (5)
+## mutant: recharge 5 min
+     × après 10 min un jeton est rendu : la 6e passe, pas la 7e 9ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > après 10 min un jeton est rendu : la 6e passe, pas la 7e
+      Tests  1 failed | 4 passed (5)
+## mutant: || -> &&
+     × AC-004 : 5 demandes passent, la 6e est refusée 40ms
+     × après 10 min un jeton est rendu : la 6e passe, pas la 7e 5ms
+     × AC-004b : 300 emails distincts passent, le 301e est refusé 168ms
+     × un refus par email ne consomme pas de jeton global 2ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > AC-004 : 5 demandes passent, la 6e est refusée
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > après 10 min un jeton est rendu : la 6e passe, pas la 7e
+ FAIL  convex/otpLimit.test.ts > otpLimit.check > AC-004b : 300 emails distincts passent, le 301e est refusé

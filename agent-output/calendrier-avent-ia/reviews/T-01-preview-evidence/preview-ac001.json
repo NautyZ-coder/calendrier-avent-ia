@@ -1,0 +1,46 @@
+{
+  "url": "https://calendrier-avent-97yw7om20-nautyz-coders-projects.vercel.app",
+  "at": "2026-12-04T10:09:23.329Z",
+  "res": {
+    "375x667": {
+      "status": 200,
+      "mentionsStatus": 200,
+      "title": "Le calendrier de l'Avent de l'IA",
+      "scrollHeight": 667,
+      "innerHeight": 667,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "email": {
+        "type": "email",
+        "autocomplete": "email"
+      },
+      "checkboxChecked": false,
+      "buttonDisabled": true,
+      "mentionsLink": true,
+      "noScroll": true,
+      "origins": [
+        "https://calendrier-avent-97yw7om20-nautyz-coders-projects.vercel.app"
+      ],
+      "consoleErrors": []
+    },
+    "320x568": {
+      "status": 200,
+      "mentionsStatus": 200,
+      "title": "Le calendrier de l'Avent de l'IA",
+      "scrollHeight": 568,
+      "innerHeight": 568,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "email": {
+        "type": "email",
+        "autocomplete": "email"
+      },
+      "checkboxChecked": false,
+      "buttonDisabled": true,
+      "mentionsLink": true,
+      "noScroll": true,
+      "origins": [
+        "https://calendrier-avent-97yw7om20-nautyz-coders-projects.vercel.app"
+      ],
+      "consoleErrors": []
+    }
+  }
+}

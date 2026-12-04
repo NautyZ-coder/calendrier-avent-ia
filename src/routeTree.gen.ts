@@ -10,11 +10,17 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CalendrierRouteImport } from './routes/calendrier'
 import { Route as MentionsRouteImport } from './routes/mentions'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CalendrierRoute = CalendrierRouteImport.update({
+  id: '/calendrier',
+  path: '/calendrier',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MentionsRoute = MentionsRouteImport.update({
@@ -25,27 +31,31 @@ const MentionsRoute = MentionsRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/calendrier': typeof CalendrierRoute
   '/mentions': typeof MentionsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/calendrier': typeof CalendrierRoute
   '/mentions': typeof MentionsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/calendrier': typeof CalendrierRoute
   '/mentions': typeof MentionsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/mentions'
+  fullPaths: '/' | '/calendrier' | '/mentions'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/mentions'
-  id: '__root__' | '/' | '/mentions'
+  to: '/' | '/calendrier' | '/mentions'
+  id: '__root__' | '/' | '/calendrier' | '/mentions'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CalendrierRoute: typeof CalendrierRoute
   MentionsRoute: typeof MentionsRoute
 }
 
@@ -56,6 +66,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/calendrier': {
+      id: '/calendrier'
+      path: '/calendrier'
+      fullPath: '/calendrier'
+      preLoaderRoute: typeof CalendrierRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mentions': {
@@ -70,6 +87,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CalendrierRoute: CalendrierRoute,
   MentionsRoute: MentionsRoute,
 }
 export const routeTree = rootRouteImport

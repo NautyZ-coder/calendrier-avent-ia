@@ -1,0 +1,5 @@
+(sortie de `npx convex dev --once`, 04/12/2026, nom d'équipe / déploiement / URL retirés)
+▌ Developing against deployment: [Development] <redacted> (dev)
+- Preparing Convex functions...
+✔ Convex functions ready! (6.45s)
+EXIT=0

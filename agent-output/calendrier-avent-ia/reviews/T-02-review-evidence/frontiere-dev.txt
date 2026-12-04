@@ -1,0 +1,11 @@
+1 otpLimit:check (internal) depuis client public -> ERREUR name=Error data=undefined msg=[Request ID: <id>] Server Error
+2 auth:store (internal) depuis client public -> ERREUR name=Error data=undefined msg=[Request ID: <id>] Server Error
+3 consent:set sans session -> ERREUR name=ConvexError data={"code":"NON_CONNECTE"} msg=[Request ID: <id>] Server Error
+4 consent:set avec userId en plus -> ERREUR name=Error data=undefined msg=[Request ID: <id>] Server Error
+5 users:me sans session -> OK null
+6 auth:signIn email avec majuscules -> ERREUR name=ConvexError data={"code":"EMAIL_INVALIDE"} msg=[Request ID: <id>] Server Error
+7 auth:signIn email avec espace final -> ERREUR name=ConvexError data={"code":"EMAIL_INVALIDE"} msg=[Request ID: <id>] Server Error
+8 auth:signIn email normalisé (clé Resend absente) -> ERREUR name=Error data=undefined msg=[Request ID: <id>] Server Error
+[CONVEX A(auth:signIn)] [ERROR] 'Provider `email` is not configured, available providers are `resend-otp`.'
+9 auth:signIn provider inconnu -> ERREUR name=Error data=undefined msg=[Request ID: <id>] Server Error
+10 auth:signIn code seul sans email (8 chiffres) -> OK {"tokens":null}

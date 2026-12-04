@@ -1,0 +1,4 @@
+otpLimit:check (internal) depuis client public -> REFUS name=Error data=undefined
+consent:set sans session -> REFUS name=ConvexError data={"code":"NON_CONNECTE"}
+consent:set avec userId en plus -> REFUS name=Error data=undefined
+users:me sans session -> OK null

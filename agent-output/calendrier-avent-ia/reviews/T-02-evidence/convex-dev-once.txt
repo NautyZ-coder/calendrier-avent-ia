@@ -1,0 +1,6 @@
+▌ Developing against deployment:
+- Preparing Convex functions...
+
+Convex AI files are not installed. Run npx convex ai-files install to get started or npx convex ai-files disable to hide this message.
+[32m✔[39m 18:28:52 Convex functions ready! (6.07s)
+exit=0

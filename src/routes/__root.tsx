@@ -1,4 +1,6 @@
 import { HeadContent, Link, Scripts, createRootRoute } from '@tanstack/react-router'
+import { ConvexAuthProvider } from '@convex-dev/auth/react'
+import { convex } from '../convex'
 
 import '@fontsource/bricolage-grotesque/latin-800.css'
 import '@fontsource/hanken-grotesk/latin-400.css'
@@ -59,7 +61,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        {children}
+        <ConvexAuthProvider client={convex}>{children}</ConvexAuthProvider>
 
         <Scripts />
       </body>

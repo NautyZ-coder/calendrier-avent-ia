@@ -1,0 +1,39 @@
+=== Mutant A : appel otpLimit.check supprimé dans verifierPuisEnvoyer ===
+-  await ctx.runMutation(internal.otpLimit.check, { email });
+     × check est appelé avec l'email, avant send 6ms
+     × si check lève, send n'est pas appelé 2ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > check est appelé avec l'email, avant send
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > si check lève, send n'est pas appelé
+      Tests  2 failed | 1 passed (3)
+  suite complète: ⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+  suite complète:       Tests  2 failed | 12 passed (14)
+=== Mutant B : send avant check ===
+-  await ctx.runMutation(internal.otpLimit.check, { email });
++  await ctx.runMutation(internal.otpLimit.check, { email });
+     × check est appelé avec l'email, avant send 6ms
+     × si check lève, send n'est pas appelé 4ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > check est appelé avec l'email, avant send
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > si check lève, send n'est pas appelé
+      Tests  2 failed | 1 passed (3)
+  suite complète: ⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+  suite complète:       Tests  2 failed | 12 passed (14)
+=== Mutant C : sendVerificationRequest n'appelle plus verifierPuisEnvoyer (envoi direct) ===
+-    await verifierPuisEnvoyer(ctx, identifier, async (email) => {
++    await (async (send: (e: string) => Promise<void>) => send(identifier))(async (email) => {
+      Tests  3 passed (3)
+  suite complète:       Tests  14 passed (14)
+=== Mutant D : contrôle EMAIL_INVALIDE supprimé ===
+-  if (email !== identifier) throw new ConvexError({ code: "EMAIL_INVALIDE" });
+     × email non normalisé : refusé sans check ni send 3ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > email non normalisé : refusé sans check ni send
+      Tests  1 failed | 2 passed (3)
+  suite complète: ⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+  suite complète:       Tests  1 failed | 13 passed (14)
+=== Mutant E : ctx absent -> envoi sans limite ===
+-  if (!ctx) throw new Error("ResendOTP : ctx absent, limite de débit impossible.");
++  if (!ctx) { await send(email); return; }
+      Tests  3 passed (3)
+  suite complète:       Tests  14 passed (14)

@@ -1,0 +1,88 @@
+
+> build
+> vite build
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 226 modules transformed.
+rendering chunks...
+computing gzip size...
+.output/public/assets/hanken-grotesk-latin-400-normal-BG6hkEXj.woff2        13.46 kB
+.output/public/assets/hanken-grotesk-latin-600-normal-CIXX6EOa.woff2        13.78 kB
+.output/public/assets/hanken-grotesk-latin-400-normal-CjyVwvJV.woff         17.24 kB
+.output/public/assets/hanken-grotesk-latin-600-normal-NEn2C4Q3.woff         17.50 kB
+.output/public/assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2        21.83 kB
+.output/public/assets/bricolage-grotesque-latin-800-normal-J50vIsBe.woff2   21.84 kB
+.output/public/assets/bricolage-grotesque-latin-800-normal-Br4b-5gk.woff    26.43 kB
+.output/public/assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff         28.20 kB
+.output/public/assets/index-BgdYg5bZ.css                                     0.98 kB │ gzip:   0.30 kB
+.output/public/assets/styles-2bhkXGto.css                                    2.97 kB │ gzip:   1.07 kB
+.output/public/assets/api-hb1eNrhY.js                                        0.39 kB │ gzip:   0.30 kB
+.output/public/assets/calendrier-DhrsR2AY.js                                 1.16 kB │ gzip:   0.63 kB
+.output/public/assets/mentions-BLSq_gsU.js                                   2.27 kB │ gzip:   0.97 kB
+.output/public/assets/routes-CNwrGecP.js                                     3.39 kB │ gzip:   1.55 kB
+.output/public/assets/index-CgWZ9xim.js                                    426.66 kB │ gzip: 134.23 kB
+
+✓ built in 265ms
+vite v8.4.1 building ssr environment for production...
+transforming...
+✓ 64 modules transformed.
+rendering chunks...
+computing gzip size...
+node_modules/.nitro/vite/services/ssr/nitro-service.json                                           0.02 kB │ gzip:  0.04 kB
+node_modules/.nitro/vite/services/ssr/assets/hanken-grotesk-latin-400-normal-BG6hkEXj.woff2       13.46 kB
+node_modules/.nitro/vite/services/ssr/assets/hanken-grotesk-latin-600-normal-CIXX6EOa.woff2       13.78 kB
+node_modules/.nitro/vite/services/ssr/assets/hanken-grotesk-latin-400-normal-CjyVwvJV.woff        17.24 kB
+node_modules/.nitro/vite/services/ssr/assets/hanken-grotesk-latin-600-normal-NEn2C4Q3.woff        17.50 kB
+node_modules/.nitro/vite/services/ssr/assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2       21.83 kB
+node_modules/.nitro/vite/services/ssr/assets/bricolage-grotesque-latin-800-normal-J50vIsBe.woff2  21.84 kB
+node_modules/.nitro/vite/services/ssr/assets/bricolage-grotesque-latin-800-normal-Br4b-5gk.woff   26.43 kB
+node_modules/.nitro/vite/services/ssr/assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff        28.20 kB
+node_modules/.nitro/vite/services/ssr/assets/router-BgdYg5bZ.css                                   0.98 kB │ gzip:  0.30 kB
+node_modules/.nitro/vite/services/ssr/assets/styles-2bhkXGto.css                                   2.97 kB │ gzip:  1.07 kB
+node_modules/.nitro/vite/services/ssr/assets/start-COmmreO7.js                                     0.12 kB │ gzip:  0.12 kB
+node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-CeyhLWeJ.js                     0.20 kB │ gzip:  0.14 kB
+node_modules/.nitro/vite/services/ssr/assets/api-DHCCmNwH.js                                       0.42 kB │ gzip:  0.29 kB
+node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-D5Pwodo9.js                1.08 kB │ gzip:  0.41 kB
+node_modules/.nitro/vite/services/ssr/assets/calendrier-BsqJ6zAT.js                                2.08 kB │ gzip:  0.87 kB
+node_modules/.nitro/vite/services/ssr/assets/mentions-BFjhYZlV.js                                  2.92 kB │ gzip:  1.08 kB
+node_modules/.nitro/vite/services/ssr/assets/router-Qct89ofu.js                                    3.03 kB │ gzip:  1.18 kB
+node_modules/.nitro/vite/services/ssr/assets/routes-KQxdSad8.js                                    5.86 kB │ gzip:  2.00 kB
+node_modules/.nitro/vite/services/ssr/index.js                                                    92.42 kB │ gzip: 23.43 kB
+
+✓ built in 128ms
+
+[nitro] ◐ Building [Nitro] (preset: node-server, compatibility: 2026-12-04)
+[nitro] ✔ Generated public .output/public
+vite v8.4.1 building nitro environment for production...
+transforming...
+✓ 279 modules transformed.
+rendering chunks...
+computing gzip size...
+.output/server/_ssr/start-COmmreO7.mjs                    0.12 kB │ gzip:   0.11 kB
+.output/server/_ssr/empty-plugin-adapters-CeyhLWeJ.mjs    0.21 kB │ gzip:   0.15 kB
+.output/server/_ssr/api-DHCCmNwH.mjs                      0.51 kB │ gzip:   0.34 kB
+.output/server/_libs/convex.mjs                           0.74 kB │ gzip:   0.42 kB
+.output/server/_libs/tanstack__react-router.mjs           0.87 kB │ gzip:   0.45 kB
+.output/server/_chunks/ssr-renderer.mjs                   1.13 kB │ gzip:   0.56 kB
+.output/server/_tanstack-start-manifest_v-D5Pwodo9.mjs    1.14 kB │ gzip:   0.44 kB
+.output/server/_runtime.mjs                               1.62 kB │ gzip:   0.74 kB
+.output/server/_ssr/calendrier-BsqJ6zAT.mjs               2.53 kB │ gzip:   0.96 kB
+.output/server/_ssr/router-Qct89ofu.mjs                   3.39 kB │ gzip:   1.25 kB
+.output/server/_ssr/mentions-BFjhYZlV.mjs                 3.65 kB │ gzip:   1.15 kB
+.output/server/_ssr/routes-KQxdSad8.mjs                   6.70 kB │ gzip:   2.08 kB
+.output/server/_libs/tanstack__history.mjs               12.22 kB │ gzip:   3.63 kB
+.output/server/_libs/seroval.mjs                         16.74 kB │ gzip:   4.01 kB
+.output/server/_libs/react.mjs                           17.72 kB │ gzip:   4.60 kB
+.output/server/index.mjs                                 19.02 kB │ gzip:   6.08 kB
+.output/server/_libs/@tanstack/react-router+[2...].mjs   34.17 kB │ gzip:   9.10 kB
+.output/server/_libs/h3+rou3+srvx.mjs                    73.22 kB │ gzip:  19.14 kB
+.output/server/_ssr/ssr.mjs                              90.89 kB │ gzip:  23.29 kB
+.output/server/_libs/@tanstack/router-core+[...].mjs    107.75 kB │ gzip:  25.66 kB
+.output/server/_libs/@convex-dev/auth+[...].mjs         162.82 kB │ gzip:  36.94 kB
+.output/server/_libs/@tanstack/react-router+[...].mjs   690.02 kB │ gzip: 146.54 kB
+
+✓ built in 136ms
+ℹ Generated .output/nitro.json
+
+[nitro] ✔ You can preview this build using npx vite preview

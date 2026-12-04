@@ -1,0 +1,2 @@
+envoi 1 : message affiché = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; étape code atteinte = false
+  après envoi 1 : scrollHeight=667 innerHeight=667 -> sans scroll

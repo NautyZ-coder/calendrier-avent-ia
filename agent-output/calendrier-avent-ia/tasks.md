@@ -27,6 +27,10 @@ _Une tranche = une branche = une PR = de la valeur observable. Score /5 (critèr
 - [ ] **Précisions mentions** : « consentement aux rappels et aux emails de Brice », sort du calendrier d'un opt-in après le 31/01/2027 (D-028), droit d'opposition nommé — re-revue T-01 N10.
 - [ ] **Chemins locaux** dans `plans/` et `research/` à neutraliser avant de rendre le repo public — revue T-01 N3.
 - [ ] **Vérif iPhone SE dans Instagram** (marge de hauteur de la landing) en T-06 — revue T-01 N7.
+- [ ] **Message « clé Resend absente »** : aujourd'hui l'utilisateur lit « Vérifie ton email » ; prévoir « Le calendrier ouvre très bientôt » pour l'erreur de configuration — re-revue T-02.
+- [ ] **Trous de test M2** : provider qui contournerait `verifierPuisEnvoyer`, `ctx` absent qui enverrait sans limite — re-revue T-02.
+- [ ] **Nettoyer la base DEV** : users de test `*@example.invalid` (t02-probe, review.t02*, rr.t02*) — revues T-02.
+- [ ] **Parcours vrai email (dès clé Resend)** : AC-001 étape code, AC-002, AC-003, AC-004 en navigateur, AC-005b, AC-019/020, M1 en réel.
 
 ## Hors app (en parallèle)
 - Lien en bio + Manychat sur le mot-clé CALENDRIER (abonnés seulement) → skill `ressource-manychat`, une fois l'URL prod connue (après T-06).

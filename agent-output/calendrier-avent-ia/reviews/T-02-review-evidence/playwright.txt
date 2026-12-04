@@ -1,0 +1,3 @@
+AC-005 URL finale = / -> PASS ; grille 24 cases affichée à un moment = false
+AC-001 étape email : scrollHeight=667 innerHeight=667 -> PASS sans scroll ; case cochée=false ; libellé="Je veux recevoir le rappel du jour et les emails de Brice" ; type=email autocomplete=email
+Envoi avec majuscules/espaces (clé Resend absente) : email envoyé au serveur = "email":"review.t02@example.invalid", ; message = "Impossible d'envoyer le code. Vérifie ton email et réessaie." ; scrollHeight=667 innerHeight=667 -> sans scroll

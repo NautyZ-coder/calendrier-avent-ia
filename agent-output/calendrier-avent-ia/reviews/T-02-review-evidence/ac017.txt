@@ -1,0 +1,54 @@
+# AC-017 sur la branche t-02 (commit 6b9e35e), revue indépendante 04/12/2026
+
+## git grep -nE "re_[A-Za-z0-9]{6}|@gmail|@bricechekhab|eyJ|gho_" t-02 -- . ":!package-lock.json"  (préfixe t-02: retiré)
+agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.
+agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau
+agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une cl
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUT
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:2:t-01:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-file
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:4:t-01:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui 
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:5:t-01:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:10:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:11:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:13:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:14:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:24:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` +
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:26:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ress
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:27:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git gre
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:32:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:33:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-outp
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:35:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-outp
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:36:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-outp
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:40:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:42:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:3
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:43:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:4
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:48:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:9
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:49:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:51:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:52:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:57:agent-output/calendrier-avent-ia/reviews/T-01.md:65:**Description.** `agent-ou
+agent-output/calendrier-avent-ia/reviews/T-01-rereview.md:81:- Code (tout sauf `agent-output` et le lockfile) : 0 occurrence de `gho_|eyJ|sk_|ghp_|re_…|AUTH_|@g
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + re
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:3:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemb
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:4:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:9:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -n
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:10:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:12:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:13:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output
+agent-output/calendrier-avent-ia/reviews/T-01.md:65:**Description.** `agent-output/calendrier-avent-ia/decisions.md:58` : `MAIL_FROM` (ex. `Brice <calendrier@[d
+
+## Même recherche restreinte au code (src/ convex/ hors _generated, configs racine)
+(aucune ligne = rien)
+
+## Noms de déploiement Convex / équipe / URL convex.cloud|site / CONVEX_DEPLOYMENT= dans les fichiers suivis
+(aucune ligne = rien)
+
+## git ls-files | grep -E 'env|gifts'
+.env.example
+gifts.example.json
+
+## .env.local ignoré
+.gitignore:11:*.local	.env.local

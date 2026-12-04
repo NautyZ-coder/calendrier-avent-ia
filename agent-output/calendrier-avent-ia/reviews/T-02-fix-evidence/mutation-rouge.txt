@@ -1,0 +1,52 @@
+
+ RUN  v5.1.2 /Users/brice/Documents/Claude/Projects/SANDBOX/calendrier-avent-ia
+
+ ❯ convex/ResendOTP.test.ts (3 tests | 2 failed) 9ms
+   ❯ verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) (3)
+     × check est appelé avec l'email, avant send 5ms
+     × si check lève, send n'est pas appelé 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > check est appelé avec l'email, avant send
+AssertionError: expected "vi.fn()" to be called with arguments: [ {}, { email: 'a@x.fr' } ]
+
+Number of calls: 0
+
+ ❯ convex/ResendOTP.test.ts:22:25
+     20|     });
+     21|     await verifierPuisEnvoyer(fakeCtx(runMutation), "a@x.fr", send);
+     22|     expect(runMutation).toHaveBeenCalledWith(internal.otpLimit.check, …
+       |                         ^
+     23|     expect(send).toHaveBeenCalledWith("a@x.fr");
+     24|     expect(calls).toEqual(["check", "send"]);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  convex/ResendOTP.test.ts > verifierPuisEnvoyer (branchement ResendOTP vers otpLimit.check) > si check lève, send n'est pas appelé
+AssertionError: promise resolved "undefined" instead of rejecting
+
+- Expected:
+Error {
+  "message": "rejected promise",
+}
+
++ Received:
+undefined
+
+ ❯ convex/ResendOTP.test.ts:32:76
+     30|     });
+     31|     const send = vi.fn(async () => {});
+     32|     await expect(verifierPuisEnvoyer(fakeCtx(runMutation), "a@x.fr", s…
+       |                                                                            ^
+     33|     expect(send).not.toHaveBeenCalled();
+     34|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 1 passed (3)
+   Start at  18:42:35
+   Duration  194ms (environment 34%, import 28%, transform 26%, tests 9%, worker 3%)
+

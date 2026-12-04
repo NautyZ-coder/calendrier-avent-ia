@@ -1,0 +1,6 @@
+client WebSocket (celui de ConvexReactClient), erreur ConvexError réelle :
+  name = ConvexError | data = {"code":"EMAIL_INVALIDE"}
+  String(e) = ConvexError: [CONVEX A(auth:signIn)] [Request ID: <id>] Server Error
+  String(e.data) = [object Object]
+  e.message contient le code ?  true
+  isTropDeDemandes(erreur avec data.code=TROP_DE_DEMANDES) = false

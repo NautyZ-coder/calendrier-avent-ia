@@ -1,0 +1,13 @@
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 /Users/brice/Documents/Claude/Projects/SANDBOX/calendrier-avent-ia
+
+
+ Test Files  3 passed (3)
+      Tests  14 passed (14)
+   Start at  18:42:38
+   Duration  819ms (tests 36%, transform 27%, import 24%, environment 12%, worker 1%)
+

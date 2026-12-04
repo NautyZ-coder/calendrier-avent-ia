@@ -1,0 +1,70 @@
+## 1. git grep motifs AC-017 sur t-02 (fichiers suivis)
+agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:2:t-01:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:4:t-01:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:5:t-01:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:10:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:11:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:13:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:14:t-01:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:24:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:26:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:27:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:32:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:33:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:35:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:36:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:40:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:42:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:3:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:43:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:4:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:48:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:9:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:49:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:10:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:51:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:12:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:52:agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:13:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-rereview-evidence/ac017-grep.txt:57:agent-output/calendrier-avent-ia/reviews/T-01.md:65:**Description.** `agent-output/calendrier-avent-ia/decisions.md:58` : `MAIL_FROM` (ex. `Brice <calendrier@[domaine-d-envoi]>`). Le code est propre : aucune occurrence dans `src/`, la config, le README ou `.env.example`. Les autres occurrences des motifs AC-017 (`AUTH_`, `re_`, `@gmail`, `@bricechekhab`) sont des noms de variables ou des motifs de recherche dans les docs : aucune valeur de clé. Aucun `gho_`, `eyJ`, `sk_` ou `ghp_` dans tout le repo. `gifts.local.json` et `.env*` ne sont pas suivis (seul `.env.example`, vide). AC-017, pris à la lettre (« ni email réel »), ne passe pas sur cette ligne. C'est une adresse d'expédition qui sera de toute façon visible dans chaque email envoyé.
+agent-output/calendrier-avent-ia/reviews/T-01-rereview.md:81:- Code (tout sauf `agent-output` et le lockfile) : 0 occurrence de `gho_|eyJ|sk_|ghp_|re_…|AUTH_|@gmail|@bricechekhab` (`ac017-code.txt`).
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:1:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:3:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:4:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:9:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:38:# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:10:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:39:agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:12:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:41:agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/reviews/T-01-review-evidence/ac017-grep.txt:13:agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac017.txt:42:agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/reviews/T-01.md:65:**Description.** `agent-output/calendrier-avent-ia/decisions.md:58` : `MAIL_FROM` (ex. `Brice <calendrier@[domaine-d-envoi]>`). Le code est propre : aucune occurrence dans `src/`, la config, le README ou `.env.example`. Les autres occurrences des motifs AC-017 (`AUTH_`, `re_`, `@gmail`, `@bricechekhab`) sont des noms de variables ou des motifs de recherche dans les docs : aucune valeur de clé. Aucun `gho_`, `eyJ`, `sk_` ou `ghp_` dans tout le repo. `gifts.local.json` et `.env*` ne sont pas suivis (seul `.env.example`, vide). AC-017, pris à la lettre (« ni email réel »), ne passe pas sur cette ligne. C'est une adresse d'expédition qui sera de toute façon visible dans chaque email envoyé.
+(fin)
+
+## 2. nom de déploiement / hôte / équipe / projet dans les fichiers suivis sur t-02 (nombre de lignes)
+  fichiers: 0
+  fichiers: 0
+  fichiers: 0
+  fichiers: 19
+
+## 3. mêmes contrôles sur les fichiers NON suivis et modifiés sous agent-output/ et tasks/ (seront commités)
+  fichiers examinés: 46
+  motif AC-017 dans: agent-output/calendrier-avent-ia/reviews/T-02-rereview-evidence/ac017.txt
+  motif AC-017 dans: agent-output/calendrier-avent-ia/reviews/T-02-review-evidence/ac017.txt
+  motif AC-017 dans: agent-output/calendrier-avent-ia/reviews/T-02.md
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/reviews/T-02-rereview-evidence/ac017.txt
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/reviews/T-02-rereview-evidence/test.txt
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/reviews/T-02-review-evidence/ac017.txt
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/reviews/T-02-review-evidence/test-refus-global.txt
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/reviews/T-02-review-evidence/test.txt
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/reviews/T-02.md
+  identifiant de déploiement/équipe/projet dans: agent-output/calendrier-avent-ia/plans/T-02.md
+(fin)
+
+## 4. .env* suivis
+.env.example
+(fin)
+
+## 5. Lecture
+- Section 1 : toutes les occurrences sont des motifs de recherche dans les docs/preuves de revue, aucune valeur.
+- src/ convex/ public/ : 0 occurrence (git grep -c sur t-02, sortie vide).
+- Section 2 : 0 fichier suivi contient le nom de déploiement, l hôte ou l équipe. Les 19 lignes comptées = nom du projet Convex, identique au nom du repo public (pas un secret).
+- Section 3 : nom de déploiement, hôte, équipe : 0 fichier non suivi/modifié. Les fichiers listés ne contiennent que le nom du projet (= repo) dans des chemins. status.md ne contient plus le nom de déploiement (I1 résolu).
