@@ -1,0 +1,5 @@
+200 text/html; charset=utf-8 /
+200 text/html; charset=utf-8 /mentions
+200 image/svg+xml /favicon.svg
+404 text/html; charset=utf-8 /favicon.ico
+404 text/html; charset=utf-8 /nexiste-pas

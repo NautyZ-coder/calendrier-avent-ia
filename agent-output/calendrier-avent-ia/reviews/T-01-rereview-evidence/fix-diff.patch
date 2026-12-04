@@ -1,0 +1,191 @@
+diff --git a/package.json b/package.json
+index 1977cbb..b8e6054 100644
+--- a/package.json
++++ b/package.json
+@@ -5,9 +5,6 @@
+   "engines": {
+     "node": "24.x"
+   },
+-  "imports": {
+-    "#/*": "./src/*"
+-  },
+   "scripts": {
+     "dev": "vite dev",
+     "build": "vite build",
+diff --git a/public/favicon.svg b/public/favicon.svg
+new file mode 100644
+index 0000000..fec603c
+--- /dev/null
++++ b/public/favicon.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="4" y="4" width="56" height="56" rx="12" fill="#e9e2f7"/><rect x="4" y="4" width="56" height="18" rx="12" fill="#4a2d63"/><rect x="4" y="14" width="56" height="8" fill="#4a2d63"/><text x="32" y="53" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="30" fill="#4a2d63">1</text></svg>
+diff --git a/src/routes/__root.tsx b/src/routes/__root.tsx
+index 72d22fd..236b33f 100644
+--- a/src/routes/__root.tsx
++++ b/src/routes/__root.tsx
+@@ -1,4 +1,4 @@
+-import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
++import { HeadContent, Link, Scripts, createRootRoute } from '@tanstack/react-router'
+ 
+ import '@fontsource/bricolage-grotesque/latin-800.css'
+ import '@fontsource/hanken-grotesk/latin-400.css'
+@@ -26,6 +26,11 @@ export const Route = createRootRoute({
+       },
+     ],
+     links: [
++      {
++        rel: 'icon',
++        type: 'image/svg+xml',
++        href: '/favicon.svg',
++      },
+       {
+         rel: 'stylesheet',
+         href: appCss,
+@@ -33,8 +38,20 @@ export const Route = createRootRoute({
+     ],
+   }),
+   shellComponent: RootDocument,
++  notFoundComponent: NotFound,
+ })
+ 
++function NotFound() {
++  return (
++    <main className="page not-found">
++      <h1>Cette page n'existe pas.</h1>
++      <p>
++        <Link to="/">Retour au calendrier</Link>
++      </p>
++    </main>
++  )
++}
++
+ function RootDocument({ children }: { children: React.ReactNode }) {
+   return (
+     <html lang="fr">
+diff --git a/src/routes/mentions.tsx b/src/routes/mentions.tsx
+index 593fcc6..5976d12 100644
+--- a/src/routes/mentions.tsx
++++ b/src/routes/mentions.tsx
+@@ -12,8 +12,15 @@ function Mentions() {
+       {/* [À compléter par Brice : statut, SIRET, adresse] */}
+       <p className="todo">[À compléter par Brice : statut, SIRET, adresse]</p>
+ 
+-      <h2>Hébergement</h2>
+-      <p>Site : Vercel Inc. Données : Convex, Inc.</p>
++      <h2>Hébergement et sous-traitants</h2>
++      <p>
++        Site : Vercel Inc. Données : Convex, Inc. Envoi des emails : Resend.
++      </p>
++      <p>
++        Ces trois sociétés sont américaines. Tes données peuvent donc être
++        transférées hors de l'Union européenne. Ce transfert est encadré par
++        leurs clauses contractuelles types.
++      </p>
+ 
+       <h2>Données collectées</h2>
+       <p>
+@@ -22,18 +29,36 @@ function Mentions() {
+       </p>
+ 
+       <h2>Finalité</h2>
+-      <p>
+-        T'envoyer ton code de connexion. Un rappel quotidien n'est envoyé que
+-        si tu as coché la case.
+-      </p>
++      <p>Tes données servent à trois choses.</p>
++      <ul>
++        <li>T'envoyer ton code de connexion.</li>
++        <li>T'envoyer le rappel quotidien, seulement si tu as coché la case.</li>
++        <li>T'envoyer les emails de Brice, seulement si tu as coché la case.</li>
++      </ul>
+ 
+       <h2>Durée</h2>
+-      <p>Tes données sont conservées le temps du calendrier, puis supprimées.</p>
++      <p>
++        Si tu as coché la case : ton email est gardé jusqu'à ta désinscription,
++        et au plus 3 ans après ton dernier contact.
++      </p>
++      <p>
++        Si tu n'as pas coché la case, ou si tu t'es désinscrit·e : ton compte,
++        ton calendrier et tes ouvertures de cases sont supprimés après le 31
++        janvier 2027.
++      </p>
+ 
+       <h2>Tes droits</h2>
+       <p>
+-        Tu te désinscris avec le lien présent dans chaque email. Pour supprimer
+-        ton compte, envoie un message Instagram à @brice_lowcode.
++        Tu peux accéder à tes données, les corriger ou les faire supprimer. Tu
++        te désinscris avec le lien présent dans chaque email.
++      </p>
++      <p>
++        Pour exercer un droit ou supprimer ton compte : envoie un message
++        Instagram à @brice_lowcode, ou réponds à un email du calendrier.
++      </p>
++      <p>
++        Tu peux aussi faire une réclamation auprès de la CNIL :{' '}
++        <a href="https://www.cnil.fr">cnil.fr</a>.
+       </p>
+ 
+       <footer>
+diff --git a/src/styles.css b/src/styles.css
+index 2a2fedf..fbfdb6e 100644
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -106,13 +106,14 @@ label {
+   font-size: 0.9rem;
+ }
+ 
+-input[type='email'] {
++input[type='email'],
++input[inputmode='numeric'] {
+   width: 100%;
+   margin-top: 0.25rem;
+   padding: 0.65rem 0.75rem;
+   font: inherit;
+   font-size: 1rem;
+-  border: 2px solid var(--lilac-2);
++  border: 2px solid var(--clay);
+   border-radius: 0.5rem;
+   background: #fff;
+   color: var(--ink);
+@@ -177,3 +178,12 @@ footer {
+   padding: 0.5rem 0.75rem;
+   background: var(--lilac);
+ }
++
++.mentions ul {
++  margin: 0.25rem 0 0;
++  padding-left: 1.25rem;
++}
++
++.not-found {
++  justify-content: center;
++}
+diff --git a/tsconfig.json b/tsconfig.json
+index f24fb79..0a8fa68 100644
+--- a/tsconfig.json
++++ b/tsconfig.json
+@@ -4,10 +4,6 @@
+     "target": "ES2022",
+     "jsx": "react-jsx",
+     "module": "ESNext",
+-    "paths": {
+-      "#/*": ["./src/*"],
+-      "@/*": ["./src/*"]
+-    },
+     "lib": ["ES2022", "DOM", "DOM.Iterable"],
+     "types": ["vite/client"],
+ 
+diff --git a/vite.config.ts b/vite.config.ts
+index 6ae81ae..8e22fa9 100644
+--- a/vite.config.ts
++++ b/vite.config.ts
+@@ -6,7 +6,6 @@ import viteReact from '@vitejs/plugin-react'
+ import { nitro } from 'nitro/vite'
+ 
+ const config = defineConfig({
+-  resolve: { tsconfigPaths: true },
+   plugins: [tanstackStart(), nitro(), viteReact()],
+ })
+ 

@@ -1,0 +1,5 @@
+667 {"sh":667,"ih":667,"soonBottom":534,"footerBottom":655}
+620 {"sh":620,"ih":620,"soonBottom":534,"footerBottom":608}
+580 {"sh":580,"ih":580,"soonBottom":534,"footerBottom":568}
+560 {"sh":576,"ih":560,"soonBottom":534,"footerBottom":564}
+540 {"sh":576,"ih":540,"soonBottom":534,"footerBottom":564}

@@ -1,0 +1,24 @@
+{
+  "scrollHeight": 667,
+  "innerHeight": 667,
+  "checked": false,
+  "disabled": true,
+  "emailBorder": "rgb(74, 45, 99)",
+  "icon": "http://localhost:4321/favicon.svg",
+  "pass": true,
+  "notFound": {
+    "h1": "Cette page n'existe pas.",
+    "link": "Retour au calendrier",
+    "href": "/"
+  },
+  "consoleErrorsLandingMentions": [],
+  "consoleErrorsUnknownRoute404Intentional": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "httpErrors": [
+    "404 http://localhost:4321/nimporte-quoi"
+  ],
+  "origins": [
+    "http://localhost:4321"
+  ]
+}

@@ -1,0 +1,14 @@
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/ac001.json
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/build.txt
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/landing-375x667.png
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/mentions-375.png
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/notfound-375.png
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/proof.mjs
+agent-output/calendrier-avent-ia/reviews/T-01-fix-evidence/typecheck.txt
+package.json
+public/favicon.svg
+src/routes/__root.tsx
+src/routes/mentions.tsx
+src/styles.css
+tsconfig.json
+vite.config.ts

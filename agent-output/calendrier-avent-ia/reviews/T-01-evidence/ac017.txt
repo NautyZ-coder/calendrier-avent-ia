@@ -1,0 +1,48 @@
+# git ls-files (index)
+.env.example
+.gitignore
+CLAUDE.md
+LICENSE
+README.md
+agent-output/calendrier-avent-ia/acceptance.md
+agent-output/calendrier-avent-ia/decisions.md
+agent-output/calendrier-avent-ia/plans/T-01.md
+agent-output/calendrier-avent-ia/plans/T-02.md
+agent-output/calendrier-avent-ia/prd.md
+agent-output/calendrier-avent-ia/research/T-01.md
+agent-output/calendrier-avent-ia/research/T-02.md
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/ac001.json
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/build.txt
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/landing-375x667.png
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/mentions-375.png
+agent-output/calendrier-avent-ia/reviews/T-01-evidence/typecheck.txt
+agent-output/calendrier-avent-ia/status.md
+agent-output/calendrier-avent-ia/story-review.md
+agent-output/calendrier-avent-ia/tasks.md
+gifts.example.json
+memory.md
+package-lock.json
+package.json
+src/routeTree.gen.ts
+src/router.tsx
+src/routes/__root.tsx
+src/routes/index.tsx
+src/routes/mentions.tsx
+src/styles.css
+tasks/lessons.md
+tasks/todo.md
+tsconfig.json
+vercel.json
+vite.config.ts
+
+# git grep -nE "re_|AUTH_|@gmail|@bricechekhab" (hors package-lock)
+agent-output/calendrier-avent-ia/acceptance.md:61:  *Vérif :* `git ls-files` + recherche `re_`, `AUTH_`, `@gmail`, `@bricechekhab` hors `README`/`gifts.example.json`.
+agent-output/calendrier-avent-ia/decisions.md:58:Convex : `AUTH_RESEND_KEY`, `RESEND_API_KEY`, `SITE_URL`, `JWT_PRIVATE_KEY` + `JWKS` (générés par `npx @convex-dev/auth`), `MAIL_FROM` (ex. `Brice <cal
+agent-output/calendrier-avent-ia/plans/T-01.md:50:- Rien dans le code qui ressemble à une clé, un email réel (`@gmail`, `@bricechekhab`) ou un contenu de cadeau.
+agent-output/calendrier-avent-ia/plans/T-01.md:56:4. `git ls-files` + `git grep -nE "re_|AUTH_|@gmail|@bricechekhab"` sur la branche (AC-017).
+agent-output/calendrier-avent-ia/plans/T-02.md:5:**Prérequis bloquants (vérifier avant d'écrire une ligne, sinon stop) :** T-01 mergé sur `main` ; `.env.local` présent avec `CONVEX_DEPLOYMENT` et `VIT
+agent-output/calendrier-avent-ia/plans/T-02.md:15:- `convex/ResendOTP.ts` — provider `Email` de `@convex-dev/auth/providers/Email` : `id: "resend-otp"`, `apiKey: process.env.AUTH_RESEND_KEY`, `maxAge:
+agent-output/calendrier-avent-ia/research/T-02.md:26:- Config : `id: "resend-otp"`, `apiKey: process.env.AUTH_RESEND_KEY`, `maxAge: 60 * 15`, `generateVerificationToken`, `sendVerificationRequest({ id
+agent-output/calendrier-avent-ia/research/T-02.md:89:3. Compte Resend + clé API → `npx convex env set AUTH_RESEND_KEY ...` (et `RESEND_API_KEY` pour T-05 : même clé possible, D-019).
+agent-output/calendrier-avent-ia/story-review.md:63:R1. **BLOQUANT (nouveau, factuel) — La version de `@convex-dev/auth` n'est pas épinglée, et `latest` casse le plan.** D-012 demande une version épin
+exit=0

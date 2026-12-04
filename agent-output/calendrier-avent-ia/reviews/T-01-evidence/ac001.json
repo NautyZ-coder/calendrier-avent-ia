@@ -1,0 +1,20 @@
+{
+  "scrollHeight": 667,
+  "innerHeight": 667,
+  "h1": "Ton calendrier de l'Avent de l'IA",
+  "email": {
+    "type": "email",
+    "autocomplete": "email"
+  },
+  "checkbox": {
+    "checked": false
+  },
+  "button": {
+    "disabled": true,
+    "text": "Recevoir mon code"
+  },
+  "mentionsLink": "/mentions",
+  "requestOrigins": [
+    "http://localhost:4173"
+  ]
+}

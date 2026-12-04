@@ -1,0 +1,263 @@
+{
+  "base": "http://localhost:4317",
+  "browserVersion": "158.0.8127.88",
+  "viewports": {
+    "375x667": {
+      "scrollHeight": 667,
+      "innerHeight": 667,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "h1InView": true,
+      "email": {
+        "type": "email",
+        "autocomplete": "email",
+        "inputMode": "email",
+        "required": true,
+        "inView": true,
+        "labelText": "Ton email"
+      },
+      "checkbox": {
+        "checked": false,
+        "defaultChecked": false,
+        "inView": true,
+        "labelText": "Je veux recevoir le rappel du jour et les emails de Brice"
+      },
+      "button": {
+        "disabled": true,
+        "text": "Recevoir mon code",
+        "inView": true
+      },
+      "mentionsLink": {
+        "text": "Mentions & données",
+        "inView": true
+      },
+      "fontsLoaded": [
+        "Bricolage Grotesque 800",
+        "Hanken Grotesk 400",
+        "Hanken Grotesk 600",
+        "JetBrains Mono 500"
+      ],
+      "checkboxBox": 17.59375,
+      "lang": "fr",
+      "requestOrigins": [
+        "http://localhost:4317"
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "pass": true
+    },
+    "360x640": {
+      "scrollHeight": 640,
+      "innerHeight": 640,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "h1InView": true,
+      "email": {
+        "type": "email",
+        "autocomplete": "email",
+        "inputMode": "email",
+        "required": true,
+        "inView": true,
+        "labelText": "Ton email"
+      },
+      "checkbox": {
+        "checked": false,
+        "defaultChecked": false,
+        "inView": true,
+        "labelText": "Je veux recevoir le rappel du jour et les emails de Brice"
+      },
+      "button": {
+        "disabled": true,
+        "text": "Recevoir mon code",
+        "inView": true
+      },
+      "mentionsLink": {
+        "text": "Mentions & données",
+        "inView": true
+      },
+      "fontsLoaded": [
+        "Bricolage Grotesque 800",
+        "Hanken Grotesk 400",
+        "Hanken Grotesk 600",
+        "JetBrains Mono 500"
+      ],
+      "checkboxBox": 17.59375,
+      "lang": "fr",
+      "requestOrigins": [
+        "http://localhost:4317"
+      ],
+      "errors": [],
+      "pass": true
+    },
+    "390x844": {
+      "scrollHeight": 844,
+      "innerHeight": 844,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "h1InView": true,
+      "email": {
+        "type": "email",
+        "autocomplete": "email",
+        "inputMode": "email",
+        "required": true,
+        "inView": true,
+        "labelText": "Ton email"
+      },
+      "checkbox": {
+        "checked": false,
+        "defaultChecked": false,
+        "inView": true,
+        "labelText": "Je veux recevoir le rappel du jour et les emails de Brice"
+      },
+      "button": {
+        "disabled": true,
+        "text": "Recevoir mon code",
+        "inView": true
+      },
+      "mentionsLink": {
+        "text": "Mentions & données",
+        "inView": true
+      },
+      "fontsLoaded": [
+        "Bricolage Grotesque 800",
+        "Hanken Grotesk 400",
+        "Hanken Grotesk 600",
+        "JetBrains Mono 500"
+      ],
+      "checkboxBox": 17.59375,
+      "lang": "fr",
+      "requestOrigins": [
+        "http://localhost:4317"
+      ],
+      "errors": [],
+      "pass": true
+    },
+    "320x568": {
+      "scrollHeight": 568,
+      "innerHeight": 568,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "h1InView": true,
+      "email": {
+        "type": "email",
+        "autocomplete": "email",
+        "inputMode": "email",
+        "required": true,
+        "inView": true,
+        "labelText": "Ton email"
+      },
+      "checkbox": {
+        "checked": false,
+        "defaultChecked": false,
+        "inView": true,
+        "labelText": "Je veux recevoir le rappel du jour et les emails de Brice"
+      },
+      "button": {
+        "disabled": true,
+        "text": "Recevoir mon code",
+        "inView": true
+      },
+      "mentionsLink": {
+        "text": "Mentions & données",
+        "inView": true
+      },
+      "fontsLoaded": [
+        "Bricolage Grotesque 800",
+        "Hanken Grotesk 400",
+        "Hanken Grotesk 600",
+        "JetBrains Mono 500"
+      ],
+      "checkboxBox": 17.59375,
+      "lang": "fr",
+      "requestOrigins": [
+        "http://localhost:4317"
+      ],
+      "errors": [],
+      "pass": true
+    }
+  },
+  "negative": {
+    "enterInEmail": {
+      "navigated": false,
+      "urlBefore": "http://localhost:4317/",
+      "urlAfter": "http://localhost:4317/",
+      "newRequests": []
+    },
+    "clickDisabled": {
+      "navigated": false,
+      "urlAfter": "http://localhost:4317/",
+      "newRequests": []
+    },
+    "requestSubmitWithButtonEnabled": {
+      "navigated": false,
+      "urlAfter": "http://localhost:4317/",
+      "newRequests": []
+    }
+  },
+  "a11y": {
+    "clickLabelTogglesCheckbox": true,
+    "tabOrder": [
+      {
+        "tag": "INPUT",
+        "type": "email",
+        "text": "",
+        "outline": "solid 3px rgb(74, 45, 99)"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "",
+        "outline": "solid 3px rgb(74, 45, 99)"
+      },
+      {
+        "tag": "A",
+        "type": null,
+        "text": "Mentions & données",
+        "outline": "solid 3px rgb(74, 45, 99)"
+      },
+      {
+        "tag": "BODY",
+        "type": null,
+        "text": "Décembre 2026 · 24 casesTon ca",
+        "outline": "none 3px rgb(23, 22, 25)"
+      }
+    ]
+  },
+  "contrast": {
+    "ink_on_paper": 17.11,
+    "clay_on_paper": 10.79,
+    "clay_on_lilac": 9.04,
+    "clay_on_lilac2": 7.59,
+    "paper_on_clay": 10.79,
+    "disabledButton_paper_on_clay_at_0_55": 3.07,
+    "emailBorder_lilac2_vs_white": 1.5,
+    "focusOutline_clay_vs_paper": 10.79
+  },
+  "mentions": {
+    "url": "http://localhost:4317/mentions",
+    "h1": "Ton calendrier de l'Avent de l'IA",
+    "h2": [
+      "Éditeur",
+      "Hébergement",
+      "Données collectées",
+      "Finalité",
+      "Durée",
+      "Tes droits"
+    ],
+    "html": true,
+    "backUrl": "http://localhost:4317/",
+    "backH1": "Ton calendrier de l'Avent de l'IA"
+  },
+  "allOriginsAfterJourney": [
+    "http://localhost:4317"
+  ],
+  "directMentions": {
+    "status": 200,
+    "h1": "Mentions & données"
+  },
+  "unknownRoute": {
+    "status": 404,
+    "bodyText": "Not Found",
+    "title": "Le calendrier de l'Avent de l'IA",
+    "lang": "fr",
+    "pageErrors": [],
+    "hasLinkHome": false
+  }
+}

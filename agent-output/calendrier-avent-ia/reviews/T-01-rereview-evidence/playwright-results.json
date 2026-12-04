@@ -1,0 +1,143 @@
+{
+  "version": "158.0.8127.88",
+  "viewports": {
+    "375x667": {
+      "scrollHeight": 667,
+      "innerHeight": 667,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "h1Vis": {
+        "top": 45,
+        "bottom": 112,
+        "inViewport": true
+      },
+      "email": {
+        "type": "email",
+        "autocomplete": "email",
+        "vis": {
+          "top": 364,
+          "bottom": 411,
+          "inViewport": true
+        },
+        "border": "rgb(74, 45, 99)"
+      },
+      "checkbox": {
+        "checked": false,
+        "defaultChecked": false,
+        "label": "Je veux recevoir le rappel du jour et les emails de Brice",
+        "vis": {
+          "top": 421,
+          "bottom": 439,
+          "inViewport": true
+        }
+      },
+      "button": {
+        "disabled": true,
+        "text": "Recevoir mon code",
+        "vis": {
+          "top": 463,
+          "bottom": 509,
+          "inViewport": true
+        }
+      },
+      "mentionsLink": {
+        "top": 637,
+        "bottom": 654,
+        "inViewport": true
+      },
+      "icon": "/favicon.svg",
+      "interaction": {
+        "urlBefore": "http://localhost:4318/",
+        "after": {
+          "url": "http://localhost:4318/",
+          "email": "test@example.org",
+          "checked": false
+        },
+        "pressErr": null,
+        "clickErr": null,
+        "nonGetRequests": []
+      },
+      "pass": true,
+      "mentionsText": "Mentions & données\nÉditeur\n\nBrice Chekhab — @brice_lowcode\n\n[À compléter par Brice : statut, SIRET, adresse]\n\nHébergement et sous-traitants\n\nSite : Vercel Inc. Données : Convex, Inc. Envoi des emails : Resend.\n\nCes trois sociétés sont américaines. Tes données peuvent donc être transférées hors de l'Union européenne. Ce transfert est encadré par leurs clauses contractuelles types.\n\nDonnées collectées\n\nTon email, ton consentement aux rappels (facultatif) et les ouvertures de cases.\n\nFinalité\n\nTes données servent à trois choses.\n\nT'envoyer ton code de connexion.\nT'envoyer le rappel quotidien, seulement si tu as coché la case.\nT'envoyer les emails de Brice, seulement si tu as coché la case.\nDurée\n\nSi tu as coché la case : ton email est gardé jusqu'à ta désinscription, et au plus 3 ans après ton dernier contact.\n\nSi tu n'as pas coché la case, ou si tu t'es désinscrit·e : ton compte, ton calendrier et tes ouvertures de cases sont supprimés après le 31 janvier 2027.\n\nTes droits\n\nTu peux accéder à tes données, les corriger ou les faire supprimer. Tu te désinscris avec le lien présent dans chaque email.\n\nPour exercer un droit ou supprimer ton compte : envoie un message Instagram à @brice_lowcode, ou réponds à un email du calendrier.\n\nTu peux aussi faire une réclamation auprès de la CNIL : cnil.fr.\n\nRetour",
+      "notFound": {
+        "status": 404,
+        "lang": "fr",
+        "h1": "Cette page n'existe pas.",
+        "link": "Retour au calendrier",
+        "href": "/",
+        "afterClickUrl": "http://localhost:4318/"
+      },
+      "consoleErrorsOn404": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "consoleErrorsLandingMentions": [],
+      "httpErrors": [
+        "404 http://localhost:4318/nexiste-pas"
+      ],
+      "origins": [
+        "http://localhost:4318"
+      ]
+    },
+    "320x568": {
+      "scrollHeight": 568,
+      "innerHeight": 568,
+      "h1": "Ton calendrier de l'Avent de l'IA",
+      "h1Vis": {
+        "top": 45,
+        "bottom": 112,
+        "inViewport": true
+      },
+      "email": {
+        "type": "email",
+        "autocomplete": "email",
+        "vis": {
+          "top": 347,
+          "bottom": 394,
+          "inViewport": true
+        },
+        "border": "rgb(74, 45, 99)"
+      },
+      "checkbox": {
+        "checked": false,
+        "defaultChecked": false,
+        "label": "Je veux recevoir le rappel du jour et les emails de Brice",
+        "vis": {
+          "top": 404,
+          "bottom": 422,
+          "inViewport": true
+        }
+      },
+      "button": {
+        "disabled": true,
+        "text": "Recevoir mon code",
+        "vis": {
+          "top": 445,
+          "bottom": 492,
+          "inViewport": true
+        }
+      },
+      "mentionsLink": {
+        "top": 538,
+        "bottom": 555,
+        "inViewport": true
+      },
+      "icon": "/favicon.svg",
+      "interaction": {
+        "urlBefore": "http://localhost:4318/",
+        "after": {
+          "url": "http://localhost:4318/",
+          "email": "test@example.org",
+          "checked": false
+        },
+        "pressErr": null,
+        "clickErr": null,
+        "nonGetRequests": []
+      },
+      "pass": true,
+      "consoleErrors": [],
+      "httpErrors": [],
+      "origins": [
+        "http://localhost:4318"
+      ]
+    }
+  }
+}

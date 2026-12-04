@@ -1,0 +1,12 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch({channel:'chrome'});const p=await b.newPage({viewport:{width:375,height:667}});
+p.on('response',r=>{if(r.status()>=400)console.log('HTTP',r.status(),r.url())});
+p.on('console',m=>console.log('console',m.type(),m.text()));
+await p.goto('http://localhost:4317/',{waitUntil:'networkidle'});
+await p.click('a[href="/mentions"]');await p.waitForURL('**/mentions');
+console.log('h1 right after waitForURL:',await p.textContent('h1'));
+await p.waitForSelector('h1:has-text("Mentions")',{timeout:3000}).then(()=>console.log('h1 Mentions rendered OK')).catch(e=>console.log('NEVER rendered',e.message));
+await p.goto('http://localhost:4317/nexiste-pas',{waitUntil:'networkidle'});
+console.log('404 html:', (await p.content()).replace(/<script[\s\S]*?<\/script>/g,'').slice(0,800));
+const m=await p.evaluate(()=>{const f=document.querySelector('footer').getBoundingClientRect();return f.bottom});console.log('x',m);
+await b.close()})().catch(e=>{console.error(e.message);process.exit(1)});

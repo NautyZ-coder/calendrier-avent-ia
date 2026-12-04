@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "exemple-ressource",
+    "type": "ressource",
+    "title": "Le prompt qui résume tes mails du matin",
+    "teaser": "Colle-le dans Claude, tes 30 mails tiennent en 5 lignes.",
+    "body": "Ce que c'est, comment l'utiliser ce soir, la limite à connaître.",
+    "url": "https://ressources.bricechekhab.com/exemple",
+    "active": true
+  },
+  {
+    "slug": "exemple-projet",
+    "type": "projet",
+    "title": "Un mini-outil open source à refaire",
+    "teaser": "Le code est sur GitHub, tu le forkes, tu l'adaptes.",
+    "body": "Ce que fait le projet et comment le lancer sans coder.",
+    "url": "https://github.com/NautyZ-coder/exemple",
+    "active": true
+  },
+  {
+    "slug": "exemple-acces",
+    "type": "acces",
+    "title": "Un module de l'accompagnement",
+    "teaser": "Une vraie partie de la formation, offerte.",
+    "body": "Ce que tu y trouves (ex. : une roadmap type).",
+    "url": "https://accompagnement.bricechekhab.com/exemple",
+    "active": true
+  }
+]

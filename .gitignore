@@ -1,0 +1,12 @@
+node_modules
+dist
+.output
+.nitro
+.vercel
+.tanstack
+.env*
+!.env.example
+gifts.local.json
+.DS_Store
+*.local
+lancer-claude-code.command

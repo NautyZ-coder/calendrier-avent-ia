@@ -1,0 +1,27 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+const E = process.argv[2], B = 'http://localhost:4321';
+const b = await chromium.launch({ channel: 'chrome' });
+const ctx = await b.newContext({ viewport: { width: 375, height: 667 }, isMobile: true, deviceScaleFactor: 2 });
+const p = await ctx.newPage();
+const origins = new Set(), errors = [], bad = [];
+p.on('request', r => origins.add(new URL(r.url()).origin));
+p.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+p.on('pageerror', e => errors.push(String(e)));
+p.on('response', r => { if (r.status() >= 400) bad.push(r.status() + ' ' + r.url()); });
+await p.goto(B + '/', { waitUntil: 'networkidle' });
+const d = await p.evaluate(() => {
+  const i = document.querySelector('input[type=email]'), c = document.querySelector('input[type=checkbox]'), bt = document.querySelector('button');
+  return { scrollHeight: document.documentElement.scrollHeight, innerHeight: innerHeight, checked: c.checked, disabled: bt.disabled, emailBorder: getComputedStyle(i).borderTopColor, icon: document.querySelector('link[rel=icon]')?.href };
+});
+await p.screenshot({ path: E + '/landing-375x667.png' });
+await p.goto(B + '/mentions', { waitUntil: 'networkidle' });
+await p.screenshot({ path: E + '/mentions-375.png', fullPage: true });
+const errLM = [...errors];
+await p.goto(B + '/nimporte-quoi', { waitUntil: 'networkidle' });
+const nf = await p.evaluate(() => ({ h1: document.querySelector('h1')?.textContent, link: document.querySelector('main a')?.textContent, href: document.querySelector('main a')?.getAttribute('href') }));
+await p.screenshot({ path: E + '/notfound-375.png' });
+const res = { ...d, pass: d.scrollHeight <= 667 && !d.checked && d.disabled, notFound: nf, consoleErrorsLandingMentions: errLM, consoleErrorsUnknownRoute404Intentional: errors.slice(errLM.length), httpErrors: bad, origins: [...origins] };
+fs.writeFileSync(E + '/ac001.json', JSON.stringify(res, null, 2));
+console.log(JSON.stringify(res, null, 2));
+await b.close();

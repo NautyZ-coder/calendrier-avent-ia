@@ -1,0 +1,35 @@
+diff --git a/agent-output/calendrier-avent-ia/decisions.md b/agent-output/calendrier-avent-ia/decisions.md
+index 10b2b96..226932e 100644
+--- a/agent-output/calendrier-avent-ia/decisions.md
++++ b/agent-output/calendrier-avent-ia/decisions.md
+@@ -55,7 +55,7 @@ _Toute décision prise pendant l'implémentation et absente d'ici est une dériv
+ **Se rouvre si :** —
+ 
+ ### D-019 — Variables d'environnement
+-Convex : `AUTH_RESEND_KEY`, `RESEND_API_KEY`, `SITE_URL`, `JWT_PRIVATE_KEY` + `JWKS` (générés par `npx @convex-dev/auth`), `MAIL_FROM` (ex. `Brice <calendrier@[domaine-d-envoi]>`), `UNSUBSCRIBE_SECRET` (32 octets aléatoires, D-021).
++Convex : `AUTH_RESEND_KEY`, `RESEND_API_KEY`, `SITE_URL`, `JWT_PRIVATE_KEY` + `JWKS` (générés par `npx @convex-dev/auth`), `MAIL_FROM` (ex. `Brice <calendrier@` + domaine vérifié `>` — valeur réelle uniquement dans Convex), `UNSUBSCRIBE_SECRET` (32 octets aléatoires, D-021).
+ Vercel : `VITE_CONVEX_URL`.
+ Domaine d'envoi Resend vérifié sur `bricechekhab.com` (SPF/DKIM) **avant** l'ouverture.
+ 
+@@ -67,7 +67,7 @@ Domaine d'envoi Resend vérifié sur `bricechekhab.com` (SPF/DKIM) **avant** l'o
+ **Choix :** case à cocher **non pré-cochée** « Je veux recevoir le rappel du jour et les emails de Brice ». Sans elle, la personne a quand même son calendrier mais aucun rappel. Champs `users.marketingOptIn` (bool) + `marketingOptInAt`.
+ - **Trajet :** la valeur de la case est gardée en mémoire côté client entre l'étape email et l'étape code ; une fois connecté, le client appelle `consent.set({optIn})`. Règle serveur : **à la création du compte**, on écrit la valeur reçue ; **à une reconnexion**, une case cochée peut passer `false → true` (action explicite de la personne, même après `/stop`), mais rien ne repasse jamais à `false` automatiquement.
+ - **Désinscription :** lien `/stop?u=<userId>&t=<hmac>` où `t = HMAC-SHA256(userId, UNSUBSCRIBE_SECRET)` en hex. La page `/stop` affiche un bouton « Je me désinscris » (clic requis, pour que les scanners de liens des messageries ne désinscrivent pas tout seuls) qui appelle `consent.unsubscribe({u, t})` ; un `t` faux est refusé.
+-- **Suppression de compte / de l'email (droit RGPD) :** pas d'écran en v1. Sur demande par email, Brice supprime le user dans le dashboard Convex. Écrit dans les mentions de la landing.
++- **Suppression de compte / de l'email (droit RGPD) :** pas d'écran en v1. Sur demande (message Instagram à @brice_lowcode, ou réponse à n'importe quel email du calendrier — pas d'adresse en clair dans le repo, D-018), Brice supprime le user dans le dashboard Convex. Écrit dans les mentions. _(Modifié le 04/12/2026, revue T-01 N2.)_
+ **Alternatives écartées :** consentement implicite (illégal en France pour de la prospection) ; token aléatoire stocké en base (marche aussi, mais un secret + HMAC évite une écriture par user et suffit ici).
+ **Se rouvre si :** —
+ 
+@@ -97,6 +97,12 @@ Domaine d'envoi Resend vérifié sur `bricechekhab.com` (SPF/DKIM) **avant** l'o
+ - **Versions ajoutées à D-012 :** `@auth/core@0.41.3`, `convex-test@0.0.76`.
+ **Se rouvre si :** une version ultérieure de la ligne v1 expose un point d'accroche avant la création du code.
+ 
++### D-028 — Durée de conservation des données (04/12/2026, revue T-01 B1, tranché par Brice)
++**Choix :** inscrits **avec** consentement (`marketingOptIn = true`) : email gardé jusqu'à la désinscription, et au plus **3 ans après le dernier contact** venant de la personne (repère CNIL pour la prospection). Inscrits **sans** consentement (ou désinscrits) : compte, calendrier et ouvertures supprimés **après la fermeture du calendrier, le 31/01/2027**. La page mentions cite trois finalités : code de connexion, rappel quotidien, emails de Brice (ces deux dernières seulement si la case est cochée), et ces durées.
++**Alternatives écartées :** tout supprimer fin janvier (on perd la liste email, objectif du projet) ; garder les opt-in sans limite (non conforme au repère CNIL).
++**Conséquence :** une purge manuelle (ou script interne) début février 2027, à planifier hors v1.
++**Se rouvre si :** —
++
+ ### D-025 — Arrivée depuis Instagram
+ **Choix :** la landing tient sans scroll sur un écran 375×667, champ email `type=email` + `autocomplete=email`, champ code `inputmode=numeric autocomplete=one-time-code`. La session est stockée par Convex Auth (localStorage) : si la personne ferme l'app Instagram et revient par le lien, elle doit refaire un code — accepté.
+ **Se rouvre si :** trop de gens se plaignent de devoir se reconnecter.

@@ -1,0 +1,15 @@
+@fontsource/bricolage-grotesque    package.json=5.3.0 lock=5.3.0 OK
+@fontsource/hanken-grotesk         package.json=5.3.0 lock=5.3.0 OK
+@fontsource/jetbrains-mono         package.json=5.3.0 lock=5.3.0 OK
+@tanstack/react-router             package.json=1.170.46 lock=1.170.46 OK
+@tanstack/react-start              package.json=1.170.0 lock=1.170.0 OK
+nitro                              package.json=3.0.261103-rc lock=3.0.261103-rc OK
+react                              package.json=19.3.1 lock=19.3.1 OK
+react-dom                          package.json=19.3.1 lock=19.3.1 OK
+@types/node                        package.json=22.20.7 lock=22.20.7 OK
+@types/react                       package.json=19.3.3 lock=19.3.3 OK
+@types/react-dom                   package.json=19.3.0 lock=19.3.0 OK
+@vitejs/plugin-react               package.json=6.3.1 lock=6.3.1 OK
+typescript                         package.json=6.0.3 lock=6.0.3 OK
+vite                               package.json=8.4.1 lock=8.4.1 OK
+0
