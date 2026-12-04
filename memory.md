@@ -1,11 +1,11 @@
 # memory.md — Calendrier de l'Avent de l'IA
 
-## État (04/12/2026)
+## État (04/12/2026, fin de session)
 - Reel annonce monté (CapCut « Portrait 0047 », mot-clé CALENDRIER). Pas encore publié.
-- Plan v1 écrit et relu (verdict PASSE) dans `agent-output/calendrier-avent-ia/`.
-- T-01 fait : landing + mentions, re-revue PASSE, commit unique `main` 2ad164a (squash : la branche locale `t-01` contient l'adresse d'envoi dans son historique → ne jamais la pousser).
-- Décisions ajoutées : D-026 (socle front, versions), D-027 (précisions auth T-02 : limite email en seau à jetons, détection création par `marketingOptIn === undefined`), D-028 (conservation : opt-in jusqu'à désinscription, max 3 ans ; sinon purge 31/01/2027, validé par Brice).
-- T-02 : research + plan prêts, exécution bloquée par T-00a.
+- Repo public `NautyZ-coder/calendrier-avent-ia`, `main` poussé (squash par tranche ; branches locales `t-01`/`t-02` jamais poussées : `t-01` contient l'adresse d'envoi dans son historique).
+- T-01 livré : landing + mentions (D-028), AC-001 vérifié sur preview Vercel (protégée : test via en-tête OIDC, voir lessons).
+- T-02 livré sur `main` : OTP Convex Auth + limites (D-027) + consent.set + /calendrier protégé. Re-revue PASSE. Convex DEV créé (équipe brice-chekhab, projet calendrier-avent-ia), `VITE_CONVEX_URL` posé sur Vercel (preview). Variables Convex DEV : SITE_URL, JWT_PRIVATE_KEY, JWKS — PAS encore AUTH_RESEND_KEY / MAIL_FROM.
+- Décisions ajoutées : D-026, D-027, D-028 (conservation, validée par Brice).
 
 ## Décisions prises par défaut (Brice a dit « fais le projet » sans trancher) — à confirmer
 - Objectif : liste email avec consentement (D-021), pas abonnés.
@@ -15,7 +15,8 @@
 - Domaine `avent.bricechekhab.com` (D-024), repo public `NautyZ-coder/calendrier-avent-ia` (D-018).
 
 ## Prochaine action
-1. Brice : accord pour créer le repo public `NautyZ-coder/calendrier-avent-ia` + preview Vercel (AC-001 en preview).
-2. Brice : T-00a — compte Convex puis `npx convex dev` dans le projet, `npx @convex-dev/auth`, clé Resend dans `AUTH_RESEND_KEY` et `MAIL_FROM` (via `npx convex env set`, jamais dans le chat).
-3. Claude Code : exécuter `plans/T-02.md` (ship-story phases 3 à 5).
-4. Avant T-06 : suites de revue listées dans `tasks.md` (mentions éditeur, garanties hors UE).
+1. Brice : révoquer le jeton CLI Convex exposé en session (`npx convex logout` + `login`, et révocation dans le dashboard).
+2. Brice : compte Resend → `npx convex env set AUTH_RESEND_KEY` + `MAIL_FROM` (expéditeur de test `onboarding@resend.dev` tant que le domaine n'est pas vérifié).
+3. Claude Code : parcours vrai email (AC-002/003/004/005b/019/020, étape code sans scroll), puis nettoyage des users `*@example.invalid` en DEV.
+4. Claude Code : ship-story T-03a (tirage + cases ouvrables), puis T-03b.
+5. Avant T-06 : suites de revue dans `agent-output/.../tasks.md`.
